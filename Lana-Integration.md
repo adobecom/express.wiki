@@ -21,8 +21,8 @@ Attaching tags can help categorize group messages. Currently used ones are:
 
 Once with access, you should see unfiltered nonprod-logs in the last 5 mins using this [Splunk query](https://splunk-us.corp.adobe.com/en-US/app/app_log_always_never_assume/search?earliest=-5m&latest=now&q=search%20index%3Dlana_nonprod%20l_client%3Dexpress&display.page.search.mode=smart&dispatch.sample_ratio=1&sid=1693424800.18660_0FA13A7A-1AD0-4A70-A3E1-03464296278D)
 
-#### Splunk Reports and Dashboards:
+#### Splunk Reports and Dashboards
 INCOMING
 
-#### Alerts and CSO:
+#### Alerts and CSO
 INCOMING
