@@ -1,4 +1,3 @@
-# Lana Integration
 ## Ops wikis to read
 1. https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=WCMSOps&title=LANA+-+Log+Always+Never+Assume#LANALogAlwaysNeverAssume-lanasplunk 
 2. https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=WCMSOps&title=Lana+Processes
