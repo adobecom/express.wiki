@@ -14,7 +14,7 @@ Attaching tags can help categorize group messages. Currently used ones are:
 * `templates-api` for when templates api not returning results given the props
 * `module` for importing errors like js/css files
 
-#### Environments:
+#### Environments
 * Logs sent from *.adobe.com or *.corp.adobe.com or *.stage.adobe.com will be sent to the prod endpoint, and stored in prod index
 * Other logs will be sent to the stage endpoint, and stored in the stage index
 * Logs sent from localhost will not be sent unless with debug flag (on a page with `?lanadebug`). But they will be logged out in the browser console anyway.
