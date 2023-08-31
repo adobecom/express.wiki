@@ -7,7 +7,7 @@
 This will log a message: `window.lana.log(message, { s: 10, tags: 'block' });`.
 Our Lana integration is borrowed from the [Milo one](https://github.com/adobecom/milo/blob/main/libs/utils/lana.md). Check it out!
 
-Default sampling rate is 1%. Unhandled Block errors have a sampling rate of 10%.
+Default sampling rate is 1%. We plan to give Unhandled Block errors a sampling rate of 10%.
 
 Attaching tags can help categorize group messages. Currently used ones are:
 * `block` for unhandled errors thrown in a block
